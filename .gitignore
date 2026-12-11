@@ -1,0 +1,20 @@
+# Secretos y configuracion local: nunca se suben
+wp-config.php
+.env
+*.sql
+*.log
+backup*
+
+# WordPress: solo versionamos nuestro codigo
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/plugins/*
+!wp-content/plugins/.gitkeep
+wp-content/themes/*
+!wp-content/themes/storefront-child-northline/
+
+# Sistema
+.DS_Store
+Thumbs.db
+node_modules/
